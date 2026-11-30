@@ -15,4 +15,4 @@ Ruby on Rails · Next.js · React · Tailwind CSS · AWS (Lambda, Amplify) · Te
 
 ### 📫 Find me
 
-[pletcher.cloud](https://pletcher.cloud) · [straydevs.com](https://straydevs.com)
+[pletcher.cloud](https://pletcher.cloud) · [straydevs.com](https://straydevs.com) · [LinkedIn](https://www.linkedin.com/in/ryan-pletcher)
