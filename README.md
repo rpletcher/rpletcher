@@ -11,7 +11,14 @@ I build small, focused web apps for churches, ministries, and event organizers �
 
 ### 🛠️ Tools I use
 
-Ruby on Rails · Next.js · React · Tailwind CSS · AWS (Lambda, Amplify) · Terraform
+| Area | What I reach for |
+| --- | --- |
+| **Backend** | Ruby on Rails 8 · PostgreSQL · Redis · Devise · Node.js / TypeScript |
+| **Frontend** | Hotwire (Turbo + Stimulus) · Next.js · React · Tailwind CSS · Vite |
+| **Cloud & infra** | AWS — Lambda, API Gateway, DynamoDB, Cognito, Amplify, S3, CloudFront · AWS SAM · Terraform · Docker |
+| **Maps & geo** | MapLibre GL · OpenFreeMap · Geocoder |
+| **Payments & email** | Stripe · Postmark |
+| **Quality & monitoring** | RSpec · Capybara · RuboCop · ESLint · Prettier · Bugsnag · New Relic |
 
 ### 📫 Find me
 
